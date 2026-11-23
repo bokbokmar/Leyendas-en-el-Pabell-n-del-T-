@@ -55,6 +55,6 @@ public class MenuPausa : MonoBehaviour
     public void MenuPrincipal()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(menuPrincipal);
+        SceneManager.LoadScene("MenuPrincipal");
     }
 }

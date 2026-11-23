@@ -23,5 +23,6 @@ public void seguircoso()
     {
 
         UnityEngine.SceneManagement.SceneManager.LoadScene("MenuPrincipal");
+        Time.timeScale = 1f;
     }
 }
